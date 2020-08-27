@@ -1,0 +1,13 @@
+### Devices containing the year must be written in brackets
+* * Bad `Blade A5 2019`
+* * Good `Blade A5 (2019)`
+
+
+### Devices containing a size must contain one double quotation mark after the size
+* * Bad `GALAXY Note 8.0`
+* * Good `GALAXY Note 8.0"`
+
+
+### Devices containing the abbreviations `PRO`, `MAX`, `MINI`, `LITE`, `ACTIVE`, `CORE` must be written letter case
+* * Bad `GALAXY S4 ACTIVE`, `GALAXY S II WiMAX`
+* * Good `GALAXY S4 Active`, `GALAXY S II WiMax`
