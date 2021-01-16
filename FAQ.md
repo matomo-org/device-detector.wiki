@@ -8,3 +8,7 @@ https://consumer.huawei.com/cn/support/sparepart-price/
 https://consumer.huawei.com/ru/support/sparepart-price/
 
 you need to enter the device ID, example `JEF-AN00` full useragent `Mozilla/5.0 (Linux; Android 10; JEF-AN00 Build/XXXXX JEF-AN00; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/76.0.3809.89 Mobile Safari/537.36`
+
+# How to find Lenovo device model name
+You can find the name of the device on the specs page
+psref.lenovo.com
