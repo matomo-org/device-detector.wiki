@@ -1,7 +1,8 @@
 ### Devices containing the year must be written in brackets
 * * Bad `Blade A5 2019`
 * * Good `Blade A5 (2019)`
-
+* * Bad `MacBook Pro 15" (2018/2019)`
+* * Good `MacBook Pro 15" (2018-2019)`
 
 ### Devices containing a size must contain one double quotation mark after the size
 * * Bad `GALAXY Note 8.0`
