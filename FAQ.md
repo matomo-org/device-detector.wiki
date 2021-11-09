@@ -13,5 +13,9 @@ you need to enter the device ID, example `JEF-AN00` full useragent `Mozilla/5.0 
 You can find the name of the device on the specs page
 * https://psref.lenovo.com
 
-## Google supported devices 
-https://storage.googleapis.com/play_public/supported_devices.html
+## Google supported devices
+* https://storage.googleapis.com/play_public/supported_devices.html
+
+## Аind the `Apple` Darwin version and match it with the OS version
+* https://www.theiphonewiki.com/wiki/Kernel
+* https://en.wikipedia.org/wiki/Darwin_(operating_system)
