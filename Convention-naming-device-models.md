@@ -12,3 +12,6 @@
 ### Devices containing the abbreviations `PRO`, `MAX`, `MINI`, `LITE`, `ACTIVE`, `CORE` must be written letter case
 * * Bad `GALAXY S4 ACTIVE`, `GALAXY S II WiMAX`
 * * Good `GALAXY S4 Active`, `GALAXY S II WiMax`
+* Excludes:
+* * Bad 9 Pro Plus Max
+* * Good 9 Pro+ Max
