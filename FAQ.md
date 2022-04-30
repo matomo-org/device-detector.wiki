@@ -19,3 +19,8 @@ You can find the name of the device on the specs page
 ## Find the Apple Darwin version and match it with the OS version
 * https://www.theiphonewiki.com/wiki/Kernel
 * https://en.wikipedia.org/wiki/Darwin_(operating_system)
+
+## Other websites, registrars
+zd.taf.org.cn (shouji.tenaa.com.cn)
+
+
