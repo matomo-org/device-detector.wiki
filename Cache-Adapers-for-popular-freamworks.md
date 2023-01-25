@@ -2,4 +2,4 @@
 
 ***
 Contents:
-- Adapter [Yii2](#Yii2)
+- Adapter [Yii2](https://github.com/matomo-org/device-detector/wiki/Yii2-adapter-cache-for-device-detector)
