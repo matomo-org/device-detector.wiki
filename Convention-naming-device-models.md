@@ -15,3 +15,13 @@
 * Excludes:
 * * Bad 9 Pro Plus Max
 * * Good 9 Pro+ Max
+
+### `Realme` how to distinguish the type of device by code
+* What should let attention to:
+* * `RMX\d{4}` smartphone/phablet
+* * `RMP\d{4}` tablet
+* * `RMW\d{4}` watch 
+* for a 4-character code, there is no explicit rule for distinguishing products, but usually the larger the first two digits, the later product is released.
+
+
+
