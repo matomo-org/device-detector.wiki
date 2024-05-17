@@ -16,12 +16,24 @@
 * * Bad 9 Pro Plus Max
 * * Good 9 Pro+ Max
 
+---
+
 ### `Realme` how to distinguish the type of device by code
 * What should let attention to:
 * * `RMX\d{4}` smartphone/phablet
 * * `RMP\d{4}` tablet
 * * `RMW\d{4}` watch 
-* for a 4-character code, there is no explicit rule for distinguishing products, but usually the larger the first two digits, the later product is released.
 
+For 4-character code, there is no explicit rule for distinguishing products, but usually the larger the first two digits, the later product is released.
+
+###  `Vivo` how to distinguish the type of device by code
+* Initial letter `V` or `I` - It means who is producing the model  `V` - Vivo, `I` - iQOO
+* What should let attention to:
+* * iPA\d{4} iQOO table
+* * PA\d{4} Vivo table
+* * V\d{4} Vivo smartphone
+* * I\d{4} iQOO smartphone
+
+The first 2 digits indicate the year release, and the last 2 digits are used to indicate the product, in some models, they are followed by a letter denoting derivative versions.
 
 
