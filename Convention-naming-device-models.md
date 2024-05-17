@@ -29,10 +29,10 @@ For 4-character code, there is no explicit rule for distinguishing products, but
 ###  `Vivo` how to distinguish the type of device by code
 * Initial letter `V` or `I` - It means who is producing the model  `V` - Vivo, `I` - iQOO
 * What should let attention to:
-* * iPA\d{4} iQOO table
-* * PA\d{4} Vivo table
-* * V\d{4} Vivo smartphone
-* * I\d{4} iQOO smartphone
+* * `PA\d{4}` Vivo tablet
+* * `V\d{4}` Vivo smartphone
+* * `iPA\d{4}` iQOO tablet
+* * `I\d{4}` iQOO smartphone
 
 The first 2 digits indicate the year release, and the last 2 digits are used to indicate the product, in some models, they are followed by a letter denoting derivative versions.
 
