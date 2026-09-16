@@ -16,6 +16,10 @@
 * * Bad 9 Pro Plus Max
 * * Good 9 Pro+ Max
 
+⚠️ **Important note for the `mini` / `Mini` modifier:**
+In the vast majority of cases, the token must be capitalized as **`Mini`**. The use of the completely lowercase **`mini`** is permitted **exclusively** when the manufacturer has officially designated it as an integral part of the trademark in lowercase at the brand level (e.g., in marketing materials and official device specifications). In all other ambiguous situations, the capitalized version should be used by default.
+
+
 ---
 
 ### `Realme` how to distinguish the type of device by code
